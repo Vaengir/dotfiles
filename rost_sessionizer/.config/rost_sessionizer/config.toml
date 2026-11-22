@@ -1,0 +1,12 @@
+# rost_sessionizer configuration
+# Remove the leading "# " of a setting to use it.
+# DEFAULT_SESSION, SESSIONIZER_PATHS and SESSIONIZER_DEPTH take precedence over this file.
+
+# Session that `startup` creates and `kill` switches to
+default_session = "Default"
+
+# Folders to search, "~" stands for your home directory
+paths = ["~"]
+
+# How many folder levels below each path get searched, the search stops at repos
+depth = 3

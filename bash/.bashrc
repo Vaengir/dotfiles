@@ -63,32 +63,6 @@ export LANG=en_DK.utf8
 export FZF_DEFAULT_OPTS="--margin=5% --padding=2% --border"
 export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
 
-# --- Rost Sessionizer (exports must come before the startup call) ---
-export DEFAULT_SESSION=Default
-SESSIONIZER_PATHS=""
-for p in  vaengir \
-          vaengir/rost_sessionizer \
-          vaengir/rigit \
-          vaengir/dotfiles \
-          vaengir/Neovim \
-          vaengir/Scripts \
-          vaengir/AwesomeWM \
-          vaengir/CLearn \
-          vaengir/quicker.nvim \
-          vaengir/raddebugger \
-          vaengir/rost_interpreter \
-          vaengir/symbols-outline.nvim \
-          vaengir/tatr \
-          vaengir/zig_compiler \
-          vaengir/ZigLearn \
-          personal/sja \
-          personal/Bachelor_Latex \
-          Documents \
-          Downloads; do
-  SESSIONIZER_PATHS+="$HOME/$p/:"
-done
-export SESSIONIZER_PATHS="${SESSIONIZER_PATHS%:}"
-
 # --- Prompt and tools ---
 eval "$(starship init bash)"
 [ -f ~/.fzf.bash ] && source ~/.fzf.bash
