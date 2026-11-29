@@ -10,3 +10,13 @@ paths = ["~"]
 
 # How many folder levels below each path get searched, the search stops at repos
 depth = 3
+
+# Windows of new sessions, without them a new session gets a single shell. Each pane runs its
+# command and falls back to a shell when it exists, "" starts just a shell. Optional layout per
+# window: even-horizontal, even-vertical, main-horizontal, main-vertical or tiled.
+[[windows]]
+name = "Neovim"
+panes = ["nvim"]
+
+[[ windows]]
+name = "Bash"
