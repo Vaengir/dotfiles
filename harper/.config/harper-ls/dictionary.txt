@@ -1,5 +1,6 @@
 Adiletten
 After Sun
+Badehose
 Badehosen
 Birkenstock
 Brooks
@@ -12,32 +13,50 @@ Flasche
 Garminladekabel
 Geldbeutel
 Gesichtscreme
+Handschuhe
 Handyladekabel
 Hemd
+Jogginghosen
 Klamotten
 Kopfhörer
 Kulturbeutel
 Kurze Jogginghosen
+Laufschuhe
 Leonie
 Oneblade
 Parfüm
+Pulli
 Pullover
+Rasierer
 Rasierschaum
 Rucksack
 Salomon
 Schicke Hose
 Schlafanzug
+Schlauchschaal
 Schlüssel
+Schneehose
 Schuhe
+Skibrille
+Skisocken
 Socken
 Sonnencreme
+Sporthose
+Sportshirt
+Spätzlefänger
+Spätzlepresse
 T-Shirts
+Trinkflasche
+Uhrbänder
 Unterhosen
+Unterziehshirt
 Zahnbürste
+Zahnpasta
 claude
 cli
 frecency
 fzf
+non-zero
 rost
 sanitize
 sanitized
@@ -48,4 +67,5 @@ stdin
 stdout
 todo
 unsanitized
+unvisited
 worktrees
